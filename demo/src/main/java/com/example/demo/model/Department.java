@@ -43,6 +43,7 @@ public class Department {
     private String imagenNavbar;
     
     
+    @Builder.Default
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(name = "producto_deparments",
             joinColumns = @JoinColumn(name = "product_id"),
